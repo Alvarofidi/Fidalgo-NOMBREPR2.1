@@ -1,0 +1,76 @@
+
+body {
+    font-family: Verdana;
+}
+
+
+img {
+    width: 600px;
+}
+
+
+h1 {
+    color: #333;
+    font-size: 30px;
+}
+
+
+h2 {
+    color: #666;
+    font-size: 16px;
+}
+
+
+p, li {
+    color: #000;
+    font-size: 12px;
+}
+
+a {
+    color: blue;
+    font-size: 12px;
+}
+
+
+table {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    font-size: 12px;
+}
+
+
+thead {
+    background-color: #666;
+}
+
+thead th {
+    color: white;
+}
+
+
+tbody {
+    background-color: #fff;
+}
+
+
+tfoot {
+    background-color: #ccc;
+}
+
+
+tbody td,
+tfoot td {
+    color: #000;
+}
+
+
+caption {
+    color: #000;
+    font-size: 14px;
+}
